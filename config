@@ -21,3 +21,6 @@ keybind = cmd+\=new_split:right
 keybind = cmd+h=goto_split:previous
 keybind = cmd+l=goto_split:next
 keybind = cmd+shift+\=toggle_split_zoom
+# Ghostty 默认把 Shift+Tab 发成 \t（同 Tab），导致 nvim 里无法减缩进；
+# 这里显式让它发标准 xterm 序列 ESC[Z，nvim 就能识别为 <S-Tab>
+keybind = shift+tab=text:\x1b[Z
